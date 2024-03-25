@@ -1,0 +1,1 @@
+Nuget: [Terminal](https://www.nuget.org/packages/0xDED.Terminal)
